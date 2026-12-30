@@ -64,4 +64,3 @@ test('manual edits update changed chunks, stale ids and neighboring context', as
   unlinkSync(join(dir, file))
   assert.deepEqual(fresh.search('purple'), [])
 })
-

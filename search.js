@@ -171,4 +171,3 @@ export class MarkdownIndex {
     throw Error('该片段不存在或内容已变更，请重新检索。')
   }
 }
-
